@@ -15,6 +15,8 @@ Celem ćwiczenia było przeprowadzenie własnego benchmarku gotowych architektur
 
 **Zbiór zdjęć.** 17 zdjęć znalezionych samodzielnie w serwisie Pixabay (spoza zbioru ImageNet), z 10 różnych klas ImageNet-1K. Wszystkie zdjęcia są udostępnione na licencji Pixabay Content License. Klasę referencyjną każdego zdjęcia przypisano **przed** uruchomieniem modeli i nie zmieniano jej po zobaczeniu wyników.
 
+![Zbiór zdjęć](zbior_zdjec.png)
+
 | Plik | Klasa referencyjna | Źródło |
 |---|---|---|
 | kot_1.jpg | tabby | [Pixabay #10300356](https://pixabay.com/pl/photos/kot-kocię-uroczy-pomarańczowy-kot-10300356/) |
