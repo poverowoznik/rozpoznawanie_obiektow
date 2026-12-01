@@ -1,0 +1,9 @@
+urządzenie,cpu,cpu,cpu
+batch,1,5,17
+model,,,
+AlexNet,8.52,5.41,4.88
+EfficientNet-B0,88.26,68.21,47.35
+MobileNetV3-small,30.95,24.99,12.65
+ResNet-18,9.12,10.17,14.94
+ResNet-50,17.56,17.95,86.93
+VGG-16,54.46,50.58,71.82
