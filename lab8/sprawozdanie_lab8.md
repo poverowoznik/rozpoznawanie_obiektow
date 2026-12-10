@@ -15,8 +15,6 @@ Dodatkowo zestawiono wszystkie cztery architektury z modelem ResNet-18 pod wzgl�
 
 ### Narzędzia i zbiór danych
 
-Wykorzystano Python oraz biblioteki PyTorch, torchvision i matplotlib. Eksperyment wykonano w Google Colab. Pełny kod znajduje się w notatniku `lab08_jp.ipynb`.
-
 Zbiór FashionMNIST zawiera 60 000 obrazów treningowych i 10 000 testowych, należących do 10 klas odzieży. Obrazy mają rozmiar 28 × 28 pikseli i jeden kanał. Przygotowanie danych obejmowało konwersję do tensora oraz normalizację ze średnią 0,2860 i odchyleniem standardowym 0,3530. Nie stosowano augmentacji.
 
 Wszystkie modele korzystały z tego samego podziału danych. Zbiór testowy służył do końcowej oceny każdego wariantu po sześciu epokach.
